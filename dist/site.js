@@ -54,3 +54,18 @@ document.querySelector("#edit-enquiry").addEventListener("click", () => {
 });
 
 enquiryForm.hidden = false;
+
+// Load the YouTube player only when the visitor chooses to play the video.
+for (const facade of document.querySelectorAll(".video-facade")) {
+  facade.addEventListener("click", (event) => {
+    event.preventDefault();
+    const iframe = document.createElement("iframe");
+    iframe.src = "https://www.youtube-nocookie.com/embed/" + facade.dataset.videoId + "?autoplay=1&rel=0&modestbranding=1";
+    iframe.title = "LogicAiServices demo: from email enquiry to booked job";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allowFullscreen = true;
+    facade.replaceWith(iframe);
+    iframe.focus();
+  });
+}
