@@ -32,8 +32,12 @@ p { color: var(--slate); }
 
 .site-header { position: sticky; top: 0; z-index: 2; background: var(--white); border-bottom: 1px solid var(--line); }
 .header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.brand { flex: 0 0 auto; }
-.brand img { width: 216px; }
+.brand { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; text-decoration: none; }
+.brand img { width: 40px; }
+.brand-wordmark { display: grid; gap: 3px; line-height: 1.1; }
+.brand-wordmark strong { font-size: 1.45rem; letter-spacing: -.045em; }
+.brand-wordmark strong span { color: var(--ink-teal); }
+.brand-wordmark small { color: var(--slate); font-size: .61rem; font-weight: 650; }
 nav { display: flex; align-items: center; gap: clamp(14px, 2.3vw, 36px); }
 nav a { font-size: .91rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
 nav a:hover { color: var(--ink-teal); text-decoration: underline; text-underline-offset: 5px; }
@@ -148,7 +152,6 @@ textarea::placeholder { color: var(--slate); }
 @media (max-width: 900px) {
   section, #social-media-marketing { scroll-margin-top: 78px; }
   .header-inner { min-height: 70px; flex-wrap: wrap; gap: 9px; }
-  .brand img { width: 188px; }
   .demo-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .header-cta { display: none; }
   nav { flex-wrap: wrap; padding-block: 6px 12px; }
@@ -172,7 +175,9 @@ textarea::placeholder { color: var(--slate); }
 }
 
 @media (max-width: 420px) {
-  .brand img { width: 168px; }
+  .brand img { width: 32px; }
+  .brand-wordmark strong { font-size: 1.25rem; }
+  .brand-wordmark small { font-size: .55rem; }
   .location { font-size: .67rem; }
   .workflow-content, .workflow figcaption { padding-inline: 15px; }
   .workflow-steps li { gap: 9px; padding-inline: 9px; }

@@ -1,9 +1,9 @@
-# LogicManaged
+# LogicAiServices
 
-A static website for LogicManaged’s business automation, software development and ongoing support services.
+A static website for LogicAiServices’s business automation, software development and ongoing support services.
 
 ## Check it here
-https://mdabashar.github.io/LogicManaged/
+https://logicaiservices.com/
 
 ## Local preview
 
